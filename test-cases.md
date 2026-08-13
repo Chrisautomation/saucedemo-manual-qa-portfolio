@@ -21,7 +21,7 @@
 | TC-006 | Inventory | Inventory loads | Six products display with required data | PASS |
 | TC-007 | Inventory | Sort name A–Z | Alphabetical ascending order | PASS |
 | TC-008 | Inventory | Sort name Z–A | Alphabetical descending order | PASS |
-| TC-009 | Inventory | Product data consistency | Name, price and image remain consistent | PASS |
+| TC-009 | Inventory | Compare `problem_user` product images with the reference account | Every product retains its matching image | **FAIL — BUG-001** |
 | TC-010 | Inventory | Reapply name Z–A after navigation | Correct order is produced | PASS |
 | TC-011 | Inventory | Sort price low–high | Numeric ascending price order | PASS |
 | TC-012 | Inventory | Sort price high–low | Numeric descending price order | PASS |
